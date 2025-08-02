@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hajj Community - Luxury Travel Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <!-- Navbar -->
+<!-- <nav id="navbar">
+    <div class="logo">
+        <h1>Hajj Community</h1>
+        <!- Arabic text logo -->
+        <!-- <p class="logo-arabic">مجتمع الحج</p>
+    </div> --> 
+    <!-- <div class="toggle-btn" id="toggleBtn">
+        &#9776;
+    </div> -->
+    
+    <!-- <div class="toggle-btn">☰</div> 
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav> -->
+<nav id="navbar">
+  <div class="logo">
+      <h1>Hajj Community</h1>
+      <!-- Arabic text logo -->
+      <p class="logo-arabic">مجتمع الحج</p>
+  </div>
+  <div class="toggle-btn">☰</div>  <!-- This is the hamburger toggle button -->
+  <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h2 class="main-title">Luxury Hajj Experience</h2>
+            <p class="sub-title">Your journey begins with comfort, luxury, and peace.</p>
+            
+            <!-- Arabic Caption -->
+            <p class="arabic-caption">رحلة فاخرة إلى الأماكن المقدسة</p>
+            <p class="arabic-translation">A luxurious journey to the holy places</p>
+    
+            <!-- Button to explore packages -->
+            <button id="exploreButton">Explore Packages</button>
+        </div>
+    </section>
+    
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="content">
+            <h2 class="section-title">About Hajj Community</h2>
+            <p class="section-description">The Hajj Community provides you with a once-in-a-lifetime experience for the Hajj pilgrimage. We specialize in luxury packages tailored to your every need, from travel accommodations to guided tours. Our services ensure your pilgrimage is spiritual and comfortable.</p>
+    
+            <!-- Detailed Notes About Hajj Community -->
+            <div class="details">
+                <h3 class="details-title">Our Mission and Expertise</h3>
+                <p class="details-description">With over 25 years of experience in organizing Hajj pilgrimages, Hajj Community is committed to providing pilgrims with an unmatched, luxurious experience. We understand that the Hajj journey is deeply spiritual, and we go above and beyond to ensure comfort, safety, and ease throughout the pilgrimage. From high-end accommodations near Makkah and Madinah to personalized guided tours, we take care of every detail so that you can focus on the spiritual significance of Hajj.</p>
+            </div>
+    
+            <!-- Pricing Policy Section -->
+            <div class="pricing-policy">
+                <h3 class="pricing-title">Pricing Policy</h3>
+                <p class="pricing-description">At Hajj Community, we offer various luxury packages designed to suit different preferences and budgets. Our packages include flights, accommodation, guided tours, and transportation. We offer transparent pricing with no hidden fees. Prices are based on the chosen package, hotel category, and additional services. We aim to provide the best value without compromising the quality of your pilgrimage experience.</p>
+            </div>
+    
+            <!-- Guidance System Section -->
+            <div class="guidance-system">
+                <h3 class="guidance-title">Our Guidance System</h3>
+                <p class="guidance-description">Our expert team of certified guides accompanies you throughout the pilgrimage, ensuring you have a clear understanding of each ritual and step of the Hajj process. They are fluent in multiple languages and have deep knowledge of Islamic teachings and history. Whether you're a first-time pilgrim or a returning one, our guides offer invaluable assistance, making your journey smoother and more meaningful.</p>
+            </div>
+    
+            <!-- Arabic Text with Translation -->
+            <p class="arabic-text">مجتمع الحج يقدم لك تجربة لا تنسى في أداء مناسك الحج. نحن نقدم باقات فاخرة تلبي جميع احتياجاتك من السفر والإقامة إلى الجولات الإرشادية. خدماتنا تضمن لك رحلة روحية ومريحة.</p>
+            <p class="arabic-translation">Hajj Community offers you an unforgettable experience for performing the Hajj rituals. We provide luxurious packages that meet all your needs, from travel and accommodations to guided tours. Our services ensure a spiritual and comfortable journey.</p>
+            <button class="learn-more-btn" onclick="showMessage()">Learn More</button>
+        </div>
+        <div class="image-container">
+            <img src="https://t4.ftcdn.net/jpg/09/85/74/09/240_F_985740950_eURzZsdWKRzM6G1llLhusSS2FIyu8hsm.jpg" alt="Hajj Experience" class="about-img">
+        </div>
+    </section>
+    
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages-section">
+        <h2 class="section-title">Our Luxury Packages</h2>
+        <div class="package-container">
+            <!-- Classic Hajj Package -->
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="https://t4.ftcdn.net/jpg/09/43/11/43/240_F_943114320_1uYNN0g4N8t5z6giSA1uQAR7qiICKlHv.jpg" alt="Classic Hajj">
+                </div>
+                <h3>Classic Hajj</h3>
+                <p>Experience the sacred journey with comfort, including premium hotel stays, private transport, and guided services.</p>
+                <p class="price">Price: $19,400</p>
+                <button class="details-btn" onclick="bookNow('Classic Hajj')">Book Now</button>
+                <div class="arabic-caption">رحلة حج كلاسيكية مريحة ومميزة</div>
+            </div>
+    
+            <!-- VIP Hajj Package -->
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="https://t3.ftcdn.net/jpg/05/25/32/30/240_F_525323006_rokK78p7dlPHNszNjeDWkXXIQ9EqBryN.jpg" alt="VIP Hajj">
+                </div>
+                <h3>VIP Hajj</h3>
+                <p>A deluxe experience offering 5-star hotels, personal assistants, and private jets.</p>
+                <p class="price">Price: $34,000</p>
+                <button class="details-btn" onclick="bookNow('VIP Hajj')">Book Now</button>
+                <div class="arabic-caption">رحلة حج فاخرة مع خدمات خاصة</div>
+            </div>
+    
+            <!-- Exclusive Hajj Package -->
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="https://t3.ftcdn.net/jpg/09/09/26/82/240_F_909268216_UT5MWGepBNV9eNM7TzZb3nvADnNolo3N.jpg" alt="Exclusive Hajj">
+                </div>
+                <h3>Exclusive Hajj</h3>
+                <p>The ultimate luxury, with fully customized itineraries and unparalleled services for the most exclusive experience.</p>
+                <p class="price">Price: $49,999</p>
+                <button class="details-btn" onclick="bookNow('Exclusive Hajj')">Book Now</button>
+                <div class="arabic-caption">أرقى تجربة حج مع خدمات مخصصة</div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!--luxury hotels section-->
+    <section class="luxury-hotels">
+        <div class="container">
+          <h2>Luxury Hotels Near Makkah</h2>
+          <div class="hotel-cards">
+            <!-- Repeat this block for each hotel -->
+            <div class="hotel-card">
+              <img src="https://t4.ftcdn.net/jpg/09/87/41/59/240_F_987415996_6mpIplYtaYHpjPpFsWTdrO7sZrvAi2iV.jpg" alt="Luxury Hotel 1" class="hotel-img">
+              <div class="hotel-info">
+                <h3> Taj Hotel</h3>
+                <p class="price">Price per night: $5000</p>
+                <p class="rating">Customer Rating: 4.8/5</p>
+                <p class="description">"A majestic retreat where every detail is designed for your comfort, offering seamless luxury just a short distance from the heart of Makkah."</p>
+                <button class="book-now-btn">Book Now</button>
+              </div>
+            </div>
+            <!-- Repeat this for all 8 hotels -->
+            <div class="hotel-card">
+                <img src="https://t3.ftcdn.net/jpg/10/61/61/16/240_F_1061611641_ImuP11TAl5v8sXEogkzl5rp2kZfNN1t8.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Bilal Hotels</h3>
+                  <p class="price">Price per night: $4300</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description">"Experience the height of luxury with breathtaking views of the Haram, offering unparalleled comfort and elegance just minutes from Makkah's Holy Mosque."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t4.ftcdn.net/jpg/11/49/20/45/240_F_1149204524_gxwFTZqXeOveAUImiG4pnAB1Bol6zyRi.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>MoHiD Group</h3>
+                  <p class="price">Price per night: $4500</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description">"Indulge in a lavish stay with world-class amenities, steps away from the sacred Kaaba, blending modern luxury with spiritual tranquility."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t4.ftcdn.net/jpg/10/61/61/07/240_F_1061610753_0R7niWG0T4Q1cQiPJUuoSD8zUeaslen9.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Abdul Resorts</h3>
+                  <p class="price">Price per night: $4800</p>
+                  <p class="rating">Customer Rating: 4.8/5</p>
+                  <p class="description">"Relax in the lap of luxury and proximity to Madinah’s sacred sites, with unparalleled service and lavish accommodations that reflect the essence of elegance."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t3.ftcdn.net/jpg/11/49/20/28/240_F_1149202848_6eWoWde2sWBQub2cZuc27TbFnh9v0vUx.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Makkah Resorts</h3>
+                  <p class="price">Price per night: $5700</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description">"Perfectly located near Makkah, our 5-star sanctuary offers unmatched service and elegance, designed to make your stay as peaceful and luxurious as possible."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t3.ftcdn.net/jpg/11/49/20/38/240_F_1149203824_LfkGbkUISyF5ltS8WLgjzWBRis36Og8G.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Naaz Paradise</h3>
+                  <p class="price">Price per night: $4500</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description"> "Revel in opulence as you enjoy a stay near the Holy Mosque, with stunning views, exceptional service, and luxurious interiors that provide the ultimate spiritual escape."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t3.ftcdn.net/jpg/00/76/11/48/240_F_76114841_r1WxXi3maYiGsbuKkRmd1qMRfDZJxpGe.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Madina Hotels</h3>
+                  <p class="price">Price per night: $5300</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description">"Discover tranquility and luxury near the holy city of Madinah, where every moment of your stay is a reflection of peace, comfort, and grandeur."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t4.ftcdn.net/jpg/10/00/31/49/240_F_1000314981_224265dmcTO8pp60KNdnHHuDSpojcZ47.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Luxury Paradise</h3>
+                  <p class="price">Price per night: $5900</p>
+                  <p class="rating">Customer Rating: 5/5</p>
+                  <p class="description">"Experience divine comfort in the heart of Makkah, where elegance and convenience come together to offer the ultimate luxury retreat, steps away from the Haram."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t4.ftcdn.net/jpg/09/06/39/75/240_F_906397508_AwdFXqoENSpTdQYVYtfrT7qV91J25kiJ.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Al Massa Grand</h3>
+                  <p class="price">Price per night: $4500</p>
+                  <p class="rating">Customer Rating: 4.8/5</p>
+                  <p class="description">"Immerse yourself in the tranquil luxury of our hotel near Makkah, where modern comforts blend seamlessly with the spirituality of the Holy Mosque."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t3.ftcdn.net/jpg/03/09/37/22/240_F_309372241_C9uf6Pwbu7sksJorz2tlOF3gh3qp6CL9.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Al Nadeem Hotels</h3>
+                  <p class="price">Price per night: $4900</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description">"Experience unparalleled luxury just minutes from the Prophet’s Mosque in Madinah, where the fusion of elegance and spirituality creates an unforgettable stay."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://as1.ftcdn.net/v2/jpg/10/61/61/48/1000_F_1061614834_uSnMZRvGdjdRPTLeDlGmi2BFv6ossbDy.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Al Husa Hotels</h3>
+                  <p class="price">Price per night: $5800</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description">"A luxurious gateway to the holy cities, offering a sophisticated ambiance, exquisite service, and sweeping views of the Kaaba for the discerning traveler."</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>
+              <div class="hotel-card">
+                <img src="https://t4.ftcdn.net/jpg/10/61/60/99/240_F_1061609990_gqSJxeOgpgy9kYQN8L3S5NTbUuhlZjaj.jpg" alt="Luxury Hotel 1" class="hotel-img">
+                <div class="hotel-info">
+                  <h3>Uzain&Hunayn Resorts</h3>
+                  <p class="price">Price per night: $7490</p>
+                  <p class="rating">Customer Rating: 4.9/5</p>
+                  <p class="description">"From the moment you arrive, be captivated by the stunning beauty and refined luxury of our hotel near Makkah, offering an extraordinary blend of modern amenities and sacred proximity.</p>
+                  <button class="book-now-btn">Book Now</button>
+                </div>
+              </div>                 
+          </div>
+        </div>
+      </section>
+      
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="testimonial-slider">
+            <!-- Testimonial 1 (Arabic customer) -->
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://t3.ftcdn.net/jpg/08/31/08/70/240_F_831087034_98PMjFwUwTUzVyxOitS3tandvPgQ0goQ.jpg" alt="Client Image 1">
+                </div>
+                <div class="testimonial-text">
+                    <p>"تجربة حج لا تُنسى، كانت كل التفاصيل الفاخرة جعلت رحلتنا مميزة للغاية." - فاطمة -Shiekh Fazil& Syed Husa</p>
+                </div>
+            </div>
+            <!-- Testimonial 2 (Indian customer) -->
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://t3.ftcdn.net/jpg/10/57/37/28/240_F_1057372808_HMuH7ACSnojPkVlxryC5WK4YyREBaqcl.jpg" alt="Client Image 2">
+                </div>
+                <div class="testimonial-text">
+                    <p>"The VIP package was absolutely worth it. I felt pampered every step of the way!" -Anas</p>
+                </div>
+            </div>
+            <!-- Testimonial 3 (Generic testimonial) -->
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://t3.ftcdn.net/jpg/10/88/79/42/240_F_1088794206_0Tp6MtkTHpfEgnRURu6VkrmZIo1WLsZ4.jpg" alt="Client Image 3">
+                </div>
+                <div class="testimonial-text">
+                    <p>"A truly life-changing experience. The luxury and attention to detail made our Hajj unforgettable." -Musa</p>
+                </div>
+            </div>
+            <!-- Testimonial 4 (Another Arabic customer) -->
+            <div class="testimonial-card">
+                <div class="testimonial-image">
+                    <img src="https://t4.ftcdn.net/jpg/09/63/19/57/240_F_963195751_F9Yhf2w4NsrgnfnVfyaF7B7wcLoVKZX2.jpg" alt="Client Image 4">
+                </div>
+                <div class="testimonial-text">
+                    <p>"كانت تجربة رائعة! الشعور بالراحة والخدمات الفاخرة جعلت الرحلة أكثر إيمانية" - حسن -Imran&Hani</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Hajj Community. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
+
